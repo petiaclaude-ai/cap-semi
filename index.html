@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cap Semi — Programme sportif 6–12 mois · 16 ans</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <span class="logo">🏃‍♂️</span>
+    <div>
+      <h1>Cap Semi</h1>
+      <p>Programme 24 semaines · course + musculation au poids du corps · 16 ans</p>
+    </div>
+  </div>
+  <div class="health-banner">🩺 Santé avant performance · Régularité avant intensité · Repos = entraînement</div>
+</header>
+
+<nav class="tabs" id="tabs">
+  <button data-tab="accueil" class="active">🏠 Accueil & Bilan</button>
+  <button data-tab="planning">🗓️ Semaine type</button>
+  <button data-tab="course">🏃 Course 24 sem.</button>
+  <button data-tab="muscu">💪 Musculation</button>
+  <button data-tab="nutrition">🥗 Nutrition</button>
+  <button data-tab="recup">🛌 Récupération</button>
+  <button data-tab="suivi">📊 Suivi</button>
+  <button data-tab="semi">🎯 Objectif Semi</button>
+</nav>
+
+<main>
+  <!-- ACCUEIL / BILAN -->
+  <section id="tab-accueil" class="tab active">
+    <h2>Analyse du profil & faisabilité</h2>
+    <div class="grid2">
+      <div class="card">
+        <h3>✅ Ce que ton profil a pour lui</h3>
+        <ul>
+          <li><strong>5 ans de football en club</strong> : base motrice, coordination et habitude d'effort qui se réactivent vite.</li>
+          <li><strong>16 ans</strong> : l'âge où la VO₂max et la force progressent naturellement avec l'entraînement.</li>
+          <li><strong>Disponibilité quotidienne</strong> + un créneau fixe (18 h 30–20 h) : l'habitude est le vrai moteur.</li>
+          <li><strong>Environnement forêt/chemins plats</strong> : idéal pour l'endurance fondamentale, sans choc excessif.</li>
+          <li><strong>Badminton + EPS</strong> déjà en place : une base d'activité à intégrer, pas à additionner.</li>
+          <li><strong>Un ami pour le défi</strong> : l'adhérence à un programme double quand on le partage.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>⚠️ Ce qu'il faut respecter</h3>
+        <ul>
+          <li><strong>Débutant complet en course</strong> : les tendons, os et articulations s'adaptent plus lentement que le cœur. D'où la progression lente et les semaines allégées toutes les 4 semaines.</li>
+          <li><strong>6 mois pour un semi</strong> : possible mais <strong>pas garanti</strong>. L'étape 5 km puis 10 km est la vraie priorité ; le semi n'est décidé qu'à la semaine 24 selon des critères objectifs (onglet 🎯).</li>
+          <li><strong>Croissance en cours</strong> : à 16 ans, le squelette finit de se construire. Pas de charges ajoutées improvisées, pas de séances jusqu'à l'épuisement.</li>
+          <li><strong>Sommeil à 6–7 h</strong> : c'est le point à corriger en priorité (objectif 8–10 h). Dormir moins pour s'entraîner plus = contre-productif.</li>
+          <li><strong>Mental type Goggins</strong> : garde la discipline et la régularité, oublie les entraînements extrêmes. À ton âge, la régularité bat l'héroïsme.</li>
+        </ul>
+      </div>
+    </div>
+
+    <h2>Bilan initial — prudent, aucun test maximal</h2>
+    <p class="muted">Aucun chrono maximal, aucune séance épuisante. On mesure simplement ton point de départ pour ajuster les premières semaines. Enregistre tes résultats une seule fois, en semaine 1.</p>
+    <div class="bilan-grid" id="bilanGrid"></div>
+    <button class="btn" id="saveBilan">💾 Enregistrer mon bilan</button>
+    <span id="bilanSaved" class="ok-msg"></span>
+
+    <h2>Recommandations de sécurité (avant toute chose)</h2>
+    <div class="card">
+      <ul>
+        <li><strong>Consultation de départ recommandée</strong> chez ton médecin traitant : reprise sportive après 2–3 ans d'arrêt + projet semi-marathon. C'est la seule recommandation « médicale » de ce programme ; le reste est une proposition pratique.</li>
+        <li>Achète de <strong>vraies chaussures de running</strong> avant la semaine 2, pas avant le premier entraînement (marche/course OK en baskets du sport).</li>
+        <li>Ne cours jamais <strong>deux jours de suite</strong> les 8 premières semaines.</li>
+        <li>Douleur localisée pendant l'effort = <strong>arrêt immédiat</strong>. Jamais « je finis quand même ».</li>
+        <li>Toujours avec la <strong>règle de la conversation</strong> : si tu ne peux pas parler en phrases complètes, tu cours trop vite. C'est le seul « capteur » dont tu as besoin, pas de montre GPS obligatoire.</li>
+        <li>Hydrate-toi, ne cours pas à jeun au début, préviens quelqu'un si tu sors seul en forêt.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- PLANNING -->
+  <section id="tab-planning" class="tab">
+    <h2>Planning hebdomadaire global</h2>
+    <p class="muted">1 h 30 de créneau ≠ 1 h 30 d'entraînement : les séances durent 25 à 60 min + habillage/douche. Les 7 jours de disponibilité ne font <strong>pas</strong> 7 jours d'entraînement : mercredi = repos actif, et les journées restent légères.</p>
+    <div class="schedule" id="scheduleGrid"></div>
+    <div class="card">
+      <h3>Charges de la semaine — répartition intelligente</h3>
+      <ul>
+        <li><strong>Jambes</strong> : mardi (course), vendredi (badminton), samedi/dimanche (course). D'où une musculation jambes <em>modérée</em> et jamais la veille de la sortie longue.</li>
+        <li><strong>Haut du corps</strong> : lundi et jeudi, jamais deux jours de suite intensément.</li>
+        <li><strong>Vendredi badminton</strong> compte comme une vraie séance : la semaine n'a donc jamais plus de 5 charges.</li>
+        <li><strong>Mercredi</strong> = repos actif (mobilité 10–15 min max, ou rien du tout).</li>
+        <li>Si une semaine scolaire est chargée (contrôles, fatigue) : garde les 3 courses, remplace la musculation par du gainage de 10 min. Le programme est flexible par conception.</li>
+        <li><strong>Vacances scolaires</strong> : ne rajoute pas de volume. Profite-en pour courir le matin ou avec ton ami, et dormir.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- COURSE -->
+  <section id="tab-course" class="tab">
+    <h2>Programme de course à pied — 24 semaines</h2>
+    <div class="week-nav">
+      <button class="btn" id="prevWeek">← Semaine</button>
+      <div class="week-display">
+        <span id="weekLabel">Semaine 1 / 24</span>
+        <span id="phaseLabel" class="muted"></span>
+      </div>
+      <button class="btn" id="nextWeek">Semaine →</button>
+    </div>
+    <div id="phaseDesc" class="phase-desc"></div>
+    <div id="runTable"></div>
+    <div class="legend">
+      <span class="badge run">Course</span>
+      <span class="badge deload">Semaine allégée (assimilation)</span>
+      <span class="badge milestone">Étape clé</span>
+    </div>
+    <div class="card">
+      <h3>Les principes derrière le plan</h3>
+      <ul>
+        <li><strong>Endurance fondamentale</strong> : 80 % du plan. C'est courir lentement pour construire le moteur aérobie, les capillaires et les mitochondries. Ça paraît trop lent — c'est justement le point.</li>
+        <li><strong>Test de conversation</strong> : tu dois pouvoir dire une phrase complète sans haleter. Si tu ne peux que dire 3 mots : ralentis, même jusqu'à la marche. C'est la règle n° 1, avant tout chrono.</li>
+        <li><strong>Alternance marche/course</strong> : au début, la marche n'est pas un échec, elle permet au corps d'absorber les impacts et au cœur de récupérer pendant qu'on court plus longtemps au total.</li>
+        <li><strong>Progression du volume</strong> : jamais plus de +10 % de durée par semaine, et 1 semaine sur 4 allégée (~-30 %). C'est ce rythme qui évite tendinites et périostites.</li>
+        <li><strong>Sortie longue</strong> : la séance reine. Toujours très lente, la durée compte plus que la distance. Elle grandit de 25 min à 1 h 45 en 24 semaines.</li>
+        <li><strong>Étapes intermédiaires</strong> : 5 km sans marche vers la semaine 10, repère 10 km en semaine 16. On ne parle du 21,1 km qu'après.</li>
+        <li><strong>Pas de fractionné exigeant</strong> les 12 premières semaines. Les « variations d'allure douces » qui apparaissent ensuite sont des accents de 20 s à 3 min, contrôlés, jamais à fond.</li>
+        <li><strong>Récupération</strong> : 1 jour off entre chaque course les 8 premières semaines, puis jamais plus de 2 jours consécutifs de course.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- MUSCU -->
+  <section id="tab-muscu" class="tab">
+    <h2>Musculation au poids du corps — full body progressif</h2>
+    <div class="strength-phases" id="strengthPhases"></div>
+    <p class="muted">2 séances par semaine (lundi et jeudi). Aucune séance ne dépasse 35 min. Zéro matériel. Chaque exercice a une variante plus facile et une progression — tu montes de variante seulement quand la technique est parfaite sur toutes les séries.</p>
+    <div id="strengthSessions"></div>
+    <div class="card">
+      <h3>Règles d'or de la musculation (16 ans, débutant)</h3>
+      <ul>
+        <li>Arrête chaque série <strong>2 à 3 répétitions avant l'échec</strong>. L'échec musculaire n'apporte rien à ton niveau et ralentit la récupération.</li>
+        <li>Toujours <strong>l'amplitude complète et le contrôle</strong> avant le nombre de répétitions.</li>
+        <li>Aucune charge improvisée (sac à dos chargé, bouteilles) : la progression se fait par les variantes et le tempo.</li>
+        <li>Tiens un écart de 2 jours entre les 2 séances (lundi / jeudi) — c'est fait exprès.</li>
+        <li>Si tu as couru la veille une sortie longue, garde la séance de muscu du lundi en mode léger (1 série de moins partout).</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- NUTRITION -->
+  <section id="tab-nutrition" class="tab">
+    <h2>Nutrition économique pour adolescent sportif</h2>
+    <p class="muted">Pas de régime, pas de comptage calorique, pas de compléments. La base : les repas de la famille, avec quelques ajustements simples.</p>
+    <div class="card">
+      <h3>Ce que chaque nutriment fait pour toi</h3>
+      <table class="tbl"><thead><tr><th>Rôle</th><th>Pourquoi c'est important</th><th>Sources économiques</th></tr></thead><tbody id="nutriTable"></tbody></table>
+    </div>
+    <div class="grid2" id="journeesGrid"></div>
+    <div class="grid2">
+      <div class="card"><h3>🛒 Les meilleurs rapports qualité-prix</h3><ul id="budgetList"></ul></div>
+      <div class="card"><h3>📏 Règles simples</h3><ul id="reglesList"></ul></div>
+    </div>
+    <div class="card">
+      <h3>😴 Sommeil : ta « séance » la plus rentable</h3>
+      <p>Actuellement 6–7 h → objectif <strong>8–10 h</strong> (recommandation réelle pour les 14–17 ans). Concrètement :</p>
+      <ul>
+        <li>Recule l'heure de coucher de 15 min par semaine plutôt que de tout changer d'un coup.</li>
+        <li>Écrans coupés 45 min avant le coucher : c'est le levier n° 1 à ton âge.</li>
+        <li>Après une séance à 18 h 30–20 h, le dîner à 20 h 30 puis coucher vers 22 h–22 h 30 fonctionne bien.</li>
+        <li>Une sieste de 20–30 min le mercredi ou le week-end fait des merveilles en période de progression.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- RECUP -->
+  <section id="tab-recup" class="tab">
+    <h2>Récupération & prévention des blessures</h2>
+    <div id="recoveryGuide"></div>
+    <div class="card danger">
+      <h3>🚨 Quand consulter un médecin</h3>
+      <ul id="medicalFlags"></ul>
+    </div>
+  </section>
+
+  <!-- SUIVI -->
+  <section id="tab-suivi" class="tab">
+    <h2>Suivi hebdomadaire & bilans</h2>
+    <p class="muted">5 minutes chaque dimanche soir. Tout est enregistré localement dans ton navigateur (aucune donnée envoyée nulle part).</p>
+    <div class="card">
+      <h3>Bilan hebdomadaire — <span id="surveyWeekLabel"></span></h3>
+      <div id="surveyForm"></div>
+      <button class="btn" id="saveSurvey">💾 Enregistrer la semaine</button>
+      <span id="surveySaved" class="ok-msg"></span>
+    </div>
+    <div class="card">
+      <h3>Historique</h3>
+      <div id="historyTable"></div>
+      <button class="btn ghost" id="exportData">⬇️ Exporter mes données (JSON)</button>
+      <button class="btn ghost danger-btn" id="clearData">🗑️ Effacer tout</button>
+    </div>
+    <div class="card">
+      <h3>Bilan toutes les 4 semaines (semaines 4, 8, 12, 16, 20, 24)</h3>
+      <ul>
+        <li><strong>Régularité</strong> : combien de séances prévues / réalisées sur le bloc de 4 semaines ? Objectif ≥ 85 %.</li>
+        <li><strong>Facilité respiratoire</strong> : la même allure est-elle devenue plus facile qu'il y a 4 semaines ?</li>
+        <li><strong>Tolérance à la course</strong> : aucune douleur apparue ? La sortie longue est-elle récupérée en 24 h ?</li>
+        <li><strong>Musculation</strong> : as-tu changé de variante sur au moins un exercice ? La technique reste-t-elle propre en fin de série ?</li>
+        <li><strong>Sommeil</strong> : moyenne sur 4 semaines — progresse-t-elle vers 8 h ?</li>
+        <li><strong>Motivation & douleurs</strong> : relis tes notes de semaine. Si 2 bilans d'affilée montrent « douloureux » ou « très lourd » : recule d'une semaine dans le plan, sans culpabilité. C'est prévu pour.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- SEMI -->
+  <section id="tab-semi" class="tab">
+    <h2>Objectif semi-marathon — décision en fin de semaine 24</h2>
+    <div class="card">
+      <h3>Les 6 critères objectifs (il faut les 6)</h3>
+      <ul class="criteria" id="criteriaList"></ul>
+    </div>
+    <div class="grid2">
+      <div class="card ok">
+        <h3>✅ Si les 6 critères sont réunis</h3>
+        <p>Choisis un semi 3 à 4 semaines plus tard. Programme d'affûtage : réduire le volume de ~30 % sur ces 3 semaines (courses plus courtes, même fréquence), dernière sortie longue 1 h 15 une semaine avant, 2 jours de repos complets avant la course. Sur la course : pars plus lentement que ton allure d'entraînement les 3 premiers km, marche aux ravitaillements si besoin, et l'objectif n° 1 est de terminer souriant.</p>
+      </div>
+      <div class="card warn">
+        <h3>⏳ Si 1 ou 2 critères manquent</h3>
+        <p><strong>Ce n'est pas un échec, c'est le plan qui fonctionne.</strong> Prolonge de 4 à 6 semaines : répète les semaines 21–23 (elles sont conçues pour être répétées), ou cale-toi sur un semi à la saison suivante. Rappel honnête : un débutant complet qui part de la marche/course atteint le plus souvent le semi <strong>entre 6 et 12 mois</strong>. Courir 21,1 km, ce n'est pas 2 × 10,5 km — c'est une distance qui demande des fondations. Ton ami et toi pouvez viser un 10 km officiel d'ici la semaine 16 : déjà un vrai accomplissement, avec médaille.</p>
+      </div>
+    </div>
+    <div class="card danger">
+      <h3>🚨 Jamais malgré</h3>
+      <p>On ne court <strong>jamais</strong> un semi « malgré » une douleur, « malgré » une semaine pourrie, ou « parce qu'on s'est inscrits ». Une course reportée pourra se courir plus tard. Un tendon abîmé, ça se paye 3 mois. La règle de Goggins à garder : la discipline d'y aller quand il faut. La règle à jeter : celle de s'entraîner cassé.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>Programme éducatif — ne remplace pas un avis médical. Consultation médicale recommandée avant la reprise sportive et avant tout semi-marathon.</p>
+  <p class="muted">Sources d'inspiration scientifique : recommandations en médecine du sport pédiatrique (AAP), directives OMS sur l'activité physique des 5–17 ans, recommandations de sommeil pour adolescents (AASM/CDC), principes d'entraînement en endurance fondamentale (méthode MAF/Phillip Maffetone, plans débutants type run-walk Jeff Galloway).</p>
+</footer>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
